@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Morty Ran (Mingyu Ran). Selected publications and open-source software in bioinformatics.">
+  <meta name="color-scheme" content="light">
+  <title>Morty Ran | Research and Tools</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./">Morty Ran</a>
+      <nav aria-label="Main navigation">
+        <a href="#software">Tools</a>
+        <a href="#research-notes">Research Notes</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="field">Biomolecular design and omics network</p>
+          <h1 id="intro">Morty Ran</h1>
+          <p class="alternate-name">Mingyu Ran <span lang="zh-Hans">(冉茗予)</span></p>
+          <p class="intro">I combine scientific intuition with generative modeling and protein design to develop biomolecular design methods and molecules with potential therapeutic applications.</p>
+        </div>
+        <figure class="portrait">
+          <img src="assets/morty-ran.jpg" alt="Portrait of Morty Ran" width="460" height="460" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section id="software" class="section split" aria-labelledby="software-heading">
+        <h2 id="software-heading">Tools</h2>
+        <div class="software-content">
+          <article class="software-card">
+            <p class="paper-meta">R package · Released <time datetime="2023-02-26">Feb 26, 2023</time></p>
+            <h3>NetLCP</h3>
+            <p>NetLCP takes a list of genes, microRNAs, or both associated with a biological process. It ranks regulatory combinations involving long noncoding RNAs, microRNAs, and mRNAs, identifies associated pathways, and flags genetic variants that may affect those interactions.</p>
+            <div class="actions">
+              <a class="action action-primary" href="https://github.com/mortyran/NetLCP" aria-label="NetLCP source code on GitHub">Source code</a>
+              <a class="action" href="https://mortyran.github.io/NetLCP/" aria-label="NetLCP documentation">Documentation</a>
+            </div>
+          </article>
+          <article class="software-card" id="alphasculptor" aria-labelledby="alphasculptor-heading">
+            <p class="paper-meta">Research framework · Unreleased · Since <time datetime="2026-04">Apr 2026</time></p>
+            <h3 id="alphasculptor-heading">AlphaSculptor</h3>
+            <p>AlphaSculptor is a programmable framework that uses geometric anchors and guidance potentials to steer diffusion-based design of complexes containing proteins, small molecules, ions, DNA, and RNA. It refines sequence and structure together to explore design goals such as stronger binding, pH responsiveness, subcellular targeting, and lower predicted human immunogenicity.</p>
+            <details class="work-samples">
+              <summary>Work samples <span>(3)</span></summary>
+              <div class="sample-gallery">
+                <figure class="work-sample">
+                  <a href="assets/research/alphasculptor-workflow.webp" aria-label="Open full-size figure: Design and refinement workflow">
+                    <img src="assets/research/alphasculptor-workflow.webp" alt="Diagram of the AlphaSculptor assembly and sequence–structure refinement workflow" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Design and refinement workflow</h4>
+                    <p>Illustrates how complexes are assembled and refined. Some controls in the diagram are proposed extensions.</p>
+                  </figcaption>
+                </figure>
+                <figure class="work-sample">
+                  <a href="assets/research/alphasculptor-assemblies.webp" aria-label="Open full-size figure: Complex assembly examples">
+                    <img src="assets/research/alphasculptor-assemblies.webp" alt="Six computational assembly examples, including homo- and hetero-oligomers and complexes with ligands or RNA" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Complex assembly examples</h4>
+                    <p>Selected AlphaFold 3 re-predictions show different assembly compositions. The reported scores are prediction confidence measures.</p>
+                  </figcaption>
+                </figure>
+                <figure class="work-sample">
+                  <a href="assets/research/alphasculptor-refinement.webp" aria-label="Open full-size figure: Constrained peptides and refinement">
+                    <img src="assets/research/alphasculptor-refinement.webp" alt="Three constrained peptide designs and a sequence–structure refinement example over three displayed cycles" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Constrained peptides and refinement</h4>
+                    <p>Compares cyclic peptide formats and shows how a protein–ligand design changes during computational refinement.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+          <article class="software-card" id="novatein" aria-labelledby="novatein-heading">
+            <p class="paper-meta">Research model · Unreleased · <time datetime="2026-08">Aug</time>–<time datetime="2026-10">Oct 2026</time></p>
+            <h3 id="novatein-heading">Novatein</h3>
+            <p>A multitask diffusion model for target-conditioned minibinder design, antibody fragment design (VHH and scFv), linear and cyclic peptide generation, and motif scaffolding without preset residue positions.</p>
+            <details class="work-samples">
+              <summary>Work samples <span>(4)</span></summary>
+              <div class="sample-gallery">
+                <figure class="work-sample">
+                  <a href="assets/research/novatein-architecture.webp" aria-label="Open full-size figure: Model architecture">
+                    <img src="assets/research/novatein-architecture.webp" alt="Diagram of atom and token inputs, iterative structure updates, and training supervision" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Model architecture</h4>
+                    <p>Shows how chemical information and molecular geometry enter the model and how it refines coordinates.</p>
+                  </figcaption>
+                </figure>
+                <figure class="work-sample">
+                  <a href="assets/research/novatein-training.webp" aria-label="Open full-size figure: Model size and training resources">
+                    <img src="assets/research/novatein-training.webp" alt="Table comparing reported model sizes, training hardware, training time, and datasets" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Model size and training resources</h4>
+                    <p>Summarizes reported training resources. Hardware and parameter-count conventions differ across models.</p>
+                  </figcaption>
+                </figure>
+                <figure class="work-sample">
+                  <a href="assets/research/novatein-benchmark.webp" aria-label="Open full-size figure: Overall benchmark">
+                    <img src="assets/research/novatein-benchmark.webp" alt="Computational benchmark summary with counts of passing designs, confidence scores, and structural deviations" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Overall benchmark</h4>
+                    <p>Summarizes computational screening across 22 targets. The Novatein results use a retrospectively selected run per target.</p>
+                  </figcaption>
+                </figure>
+                <figure class="work-sample">
+                  <a href="assets/research/novatein-target-results.webp" aria-label="Open full-size figure: Target-level results">
+                    <img src="assets/research/novatein-target-results.webp" alt="A per-target heatmap with pipeline outcomes and a distribution of binder structural deviations" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <h4>Target-level results</h4>
+                    <p>Shows how computational pass rates varied across targets and where attempts exited the evaluation pipeline.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+
+      <section id="research-notes" class="section split" aria-labelledby="research-notes-heading">
+        <h2 id="research-notes-heading">Research Notes</h2>
+        <div class="reading-section">
+          <!-- Research Notes entries start -->
+          <ul class="reading-list">
+          <li>
+            <p class="paper-meta"><time datetime="2026-09-27">Sep 27, 2026</time></p>
+            <span class="reading-title">Thoughts on the Prospects for Cyclic Peptides</span>
+          </li>
+        </ul>
+          <!-- Research Notes entries end -->
+        </div>
+      </section>
+
+      <section id="publications" class="section split" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <div class="papers">
+          <article class="paper">
+            <div class="paper-body">
+              <p class="paper-meta">Frontiers in Endocrinology <span>·</span> 2023</p>
+              <h3>A cell cycle–related lncRNA signature predicts the progression-free interval in papillary thyroid carcinoma</h3>
+              <p class="authors">Shuang Li, <strong>Mingyu Ran</strong>, Hong Qiao</p>
+            </div>
+            <a class="action" href="https://doi.org/10.3389/fendo.2023.1110987" aria-label="Read the paper on papillary thyroid carcinoma">Paper</a>
+          </article>
+          <article class="paper">
+            <div class="paper-body">
+              <p class="paper-meta">bioRxiv preprint <span>·</span> 2022</p>
+              <h3>NetLCP: An R package for prioritizing combinations of regulatory elements in the heterogeneous network with variant ‘switches’ detection</h3>
+              <p class="authors"><strong>Mingyu Ran</strong>, Jiankai Xu</p>
+            </div>
+            <a class="action" href="https://doi.org/10.1101/2022.10.06.511229" aria-label="Read the NetLCP preprint">Preprint</a>
+          </article>
+          <article class="paper">
+            <div class="paper-body">
+              <p class="paper-meta">Frontiers in Cell and Developmental Biology <span>·</span> 2021</p>
+              <h3>Multiplex-heterogeneous network-based capturing potential SNP “switches” of pathways associating with diverse disease characteristics of asthma</h3>
+              <p class="authors"><strong>Mingyu Ran</strong>, Zhang Yuan, Chuiting Fan, Zhou Ke, Xinxing Wang, Jiayuan Sun, Dongju Su</p>
+            </div>
+            <a class="action" href="https://doi.org/10.3389/fcell.2021.744932" aria-label="Read the paper on genetic variation and asthma">Paper</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contact" class="site-footer" aria-labelledby="contact-heading">
+    <div class="wrap footer-inner">
+      <div>
+        <h2 id="contact-heading">Contact</h2>
+        <ul class="contact-links">
+          <li><a href="mailto:ranmingyu@westlake.edu.cn">ranmingyu@westlake.edu.cn</a></li>
+          <li><a href="https://x.com/MortyRan">Twitter / X (@MortyRan)</a></li>
+          <li><a href="https://github.com/mortyran">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="wechat">
+        <figcaption>WeChat</figcaption>
+        <a href="assets/wechat-qr.png" aria-label="Open the full-size WeChat QR code">
+          <img src="assets/wechat-qr.png" alt="Scan with WeChat to add Mingyu Ran"
+               width="748" height="748" loading="lazy">
+        </a>
+      </figure>
+    </div>
+  </footer>
+</body>
+</html>
